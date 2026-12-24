@@ -1,0 +1,9 @@
+{
+  "name": "soroban-auth-playground",
+  "private": true,
+  "type": "module",
+  "description": "Throwaway scripts for learning Soroban auth. Never merged to main.",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  }
+}
